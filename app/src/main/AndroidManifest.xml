@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.yaad.app">
+
+    <!-- ========== PERMISSIONS ========== -->
+    <!-- Internet access for video streaming and upload -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    
+    <!-- Camera access for video recording -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    
+    <!-- Microphone access for audio recording -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    
+    <!-- Storage access for video upload/download -->
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    
+    <!-- Network state for checking connectivity -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- ========== APPLICATION CONFIG ========== -->
+    <application
+        android:name=".YaadApplication"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Y A A D"
+        android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+        android:usesCleartextTraffic="true"
+        android:hardwareAccelerated="true">
+        
+        <!-- ========== MAIN ACTIVITY ========== -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:windowSoftInputMode="adjustResize">
+            
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            
+            <!-- Deep linking support for video sharing -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="yaad" android:host="video" />
+            </intent-filter>
+        </activity>
+
+        <!-- ========== VIDEO RECORDING ACTIVITY ========== -->
+        <activity
+            android:name=".VideoRecordActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
+
+        <!-- ========== LIVE STREAMING ACTIVITY ========== -->
+        <activity
+            android:name=".LiveStreamActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
+
+        <!-- ========== PROFILE ACTIVITY ========== -->
+        <activity
+            android:name=".ProfileActivity"
+            android:screenOrientation="portrait" />
+
+        <!-- ========== SERVICES ========== -->
+        <!-- Push notification service -->
+        <service android:name=".services.NotificationService" />
+        
+        <!-- Video upload service -->
+        <service android:name=".services.VideoUploadService" />
+
+        <!-- ========== BROADCAST RECEIVERS ========== -->
+        <receiver android:name=".receivers.NetworkChangeReceiver">
+            <intent-filter>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+            </intent-filter>
+        </receiver>
+
+    </application>
+
+</manifest>

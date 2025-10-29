@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#0A0A0A"
+    android:padding="16dp">
+
+    <!-- Premium Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="10dp"
+        android:background="#1A1A1A"
+        android:layout_marginBottom="20dp"
+        android:backgroundTint="#1A1A1A">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Y A A D"
+            android:textColor="#FF0080"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-black" />
+
+        <TextView
+            android:id="@+id/tv_username"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🚀 User"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:padding="8dp"
+            android:background="#FF0080"
+            android:backgroundTint="#FF0080"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tv_diamonds"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="💎 50"
+            android:textColor="#FFD700"
+            android:textSize="14sp"
+            android:padding="8dp"
+            android:background="#333333"
+            android:layout_marginStart="8dp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <!-- Video Preview Area -->
+    <LinearLayout
+        android:id="@+id/video_container"
+        android:layout_width="match_parent"
+        android:layout_height="280dp"
+        android:background="#1A1A1A"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:layout_marginBottom="20dp"
+        android:backgroundTint="#1A1A1A">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🎬"
+            android:textSize="64sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Your Video Will Appear Here"
+            android:textColor="#666666"
+            android:textSize="16sp"
+            android:layout_marginTop="10dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tap buttons below to start creating!"
+            android:textColor="#444444"
+            android:textSize="12sp"
+            android:layout_marginTop="5dp" />
+
+    </LinearLayout>
+
+    <!-- Action Buttons Grid -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="20dp"
+        android:weightSum="2">
+
+        <Button
+            android:id="@+id/btn_record"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_weight="1"
+            android:text="🎥 RECORD"
+            android:textColor="#FFFFFF"
+            android:background="#FF0080"
+            android:backgroundTint="#FF0080"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginEnd="5dp"
+            android:padding="10dp" />
+
+        <Button
+            android:id="@+id/btn_upload"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_weight="1"
+            android:text="📁 UPLOAD"
+            android:textColor="#FFFFFF"
+            android:background="#0080FF"
+            android:backgroundTint="#0080FF"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginStart="5dp"
+            android:padding="10dp" />
+
+    </LinearLayout>
+
+    <!-- Second Row Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="30px"
+        android:weightSum="2">
+
+        <Button
+            android:id="@+id/btn_live"
+            android:layout_width="0dp"
+            android:layout_height="55dp"
+            android:layout_weight="1"
+            android:text="📡 GO LIVE"
+            android:textColor="#FFFFFF"
+            android:background="#FF0000"
+            android:backgroundTint="#FF0000"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:layout_marginEnd="5dp" />
+
+        <Button
+            android:id="@+id/btn_profile"
+            android:layout_width="0dp"
+            android:layout_height="55dp"
+            android:layout_weight="1"
+            android:text="👤 PROFILE"
+            android:textColor="#FFFFFF"
+            android:background="#800080"
+            android:backgroundTint="#800080"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:layout_marginStart="5dp" />
+
+    </LinearLayout>
+
+    <!-- Stats Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:background="#1A1A1A"
+        android:padding="15dp"
+        android:backgroundTint="#1A1A1A"
+        android:weightSum="3">
+
+        <TextView
+            android:id="@+id/tv_videos"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="0\nVideos"
+            android:textColor="#FF0080"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:lineSpacingExtra="4dp" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="0\nFollowers"
+            android:textColor="#0080FF"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:lineSpacingExtra="4dp" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="0\nFollowing"
+            android:textColor="#00FF80"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:lineSpacingExtra="4dp" />
+
+    </LinearLayout>
+
+    <!-- Footer Message -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="✨ Create Amazing Memories with Y A A D ✨"
+        android:textColor="#666666"
+        android:textSize="12sp"
+        android:gravity="center"
+        android:layout_marginTop="20dp"
+        android:textStyle="italic" />
+
+</LinearLayout>
